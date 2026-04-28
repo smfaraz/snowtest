@@ -1,0 +1,23 @@
+{
+  "entities": {
+    "UserConfig": {
+      "title": "User ServiceNow Configuration",
+      "description": "Stores the user specific ServiceNow instance connection details.",
+      "type": "object",
+      "properties": {
+        "instance": { "type": "string", "description": "ServiceNow Instance URL" },
+        "username": { "type": "string", "description": "ServiceNow Username" },
+        "password": { "type": "string", "description": "ServiceNow Password" },
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["instance", "username", "password", "userId"]
+    }
+  },
+  "firestore": {
+    "userConfigs/{userId}": {
+      "schema": "UserConfig",
+      "description": "Configuration for a specific user's ServiceNow instance."
+    }
+  }
+}

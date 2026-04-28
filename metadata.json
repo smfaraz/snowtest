@@ -1,0 +1,5 @@
+{
+  "name": "ServiceNow Sentinel - Integration & Logic Analyzer",
+  "description": "A technical dashboard for ServiceNow integration management. Connect any ServiceNow instance to monitor incidents in real-time, perform cross-component conflict analysis, and use AI-powered logic probing.",
+  "majorCapabilities": []
+}
